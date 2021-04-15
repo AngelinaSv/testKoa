@@ -1,6 +1,6 @@
 ### Getting Started
 
-First you need to create a database and enter your connection string(mongodb://$[hostlist]/$[database]) in ***config.js***. 
+First you need to create a database and enter your connection string('mongodb://$[hostlist]/$[database]') in ***config.js***. 
 
 The next step execute the commands:
 
